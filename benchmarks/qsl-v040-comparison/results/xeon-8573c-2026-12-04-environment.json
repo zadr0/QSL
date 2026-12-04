@@ -1,0 +1,165 @@
+{
+  "seed_commit": "59ebf20f076b84048e0dfaecbd51f3544021a4e1",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "available_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "kernel": "6.18.64",
+  "pinned_logical_cpu": 2,
+  "warmup_seconds": 0.22,
+  "measurement_seconds": 0.4,
+  "criterion_samples": 50,
+  "builds": {
+    "single": {
+      "binary_sha256": "73d211772024bf82b12b54d1c6125fc51060850c7c3d6c7bf7525b26c6047bbf",
+      "selection_sha256": "d6d3491a7ae3a9e04d00554fc0135dd2b4f2b33fbf4651464015907651611184"
+    },
+    "batch": {
+      "binary_sha256": "a6bfe53fb8fc98b7764d9a36c329a8385876c0635719cfdd43cce2282603343c",
+      "selection_sha256": "41bb56d5c0be0bbd76596eb6aca5339360065c8679ccb5186ee5eda34e3eda0f"
+    },
+    "safety": {
+      "binary_sha256": "3c573cdcb514f5892208d5f3542b665d5674616629d87a1439feb5f9e10b0eaf",
+      "selection_sha256": "67526ca4cc625124d83af9f36ac2d5e6beb25d5976b3cbe9c6359eb762054d2b"
+    }
+  },
+  "runs": [
+    {
+      "suite": "single",
+      "pass_id": 1,
+      "order": "forward",
+      "cases": 56,
+      "wall_seconds": 40.10259588400004,
+      "process_cpu_seconds": 40.047954,
+      "percent_of_one_logical_cpu": 99.86374477064253
+    },
+    {
+      "suite": "batch",
+      "pass_id": 1,
+      "order": "forward",
+      "cases": 64,
+      "wall_seconds": 46.960452379,
+      "process_cpu_seconds": 46.926941,
+      "percent_of_one_logical_cpu": 99.92863914783113
+    },
+    {
+      "suite": "safety",
+      "pass_id": 1,
+      "order": "forward",
+      "cases": 25,
+      "wall_seconds": 17.946778730000005,
+      "process_cpu_seconds": 17.938971999999993,
+      "percent_of_one_logical_cpu": 99.9565006616649
+    },
+    {
+      "suite": "batch",
+      "pass_id": 2,
+      "order": "reverse",
+      "cases": 64,
+      "wall_seconds": 47.71485282499998,
+      "process_cpu_seconds": 47.623773,
+      "percent_of_one_logical_cpu": 99.80911640797882
+    },
+    {
+      "suite": "safety",
+      "pass_id": 2,
+      "order": "reverse",
+      "cases": 25,
+      "wall_seconds": 17.835931288999973,
+      "process_cpu_seconds": 17.803854,
+      "percent_of_one_logical_cpu": 99.82015355138896
+    },
+    {
+      "suite": "single",
+      "pass_id": 2,
+      "order": "reverse",
+      "cases": 56,
+      "wall_seconds": 40.949180567999974,
+      "process_cpu_seconds": 40.89536100000001,
+      "percent_of_one_logical_cpu": 99.86856985352712
+    },
+    {
+      "suite": "safety",
+      "pass_id": 3,
+      "order": "forward",
+      "cases": 25,
+      "wall_seconds": 17.723239550000017,
+      "process_cpu_seconds": 17.696353999999985,
+      "percent_of_one_logical_cpu": 99.84830341019664
+    },
+    {
+      "suite": "single",
+      "pass_id": 3,
+      "order": "forward",
+      "cases": 56,
+      "wall_seconds": 42.07599550500004,
+      "process_cpu_seconds": 42.02192499999998,
+      "percent_of_one_logical_cpu": 99.87149322469713
+    },
+    {
+      "suite": "batch",
+      "pass_id": 3,
+      "order": "forward",
+      "cases": 64,
+      "wall_seconds": 48.25217225000006,
+      "process_cpu_seconds": 48.15443400000004,
+      "percent_of_one_logical_cpu": 99.7974427980286
+    }
+  ],
+  "http": {
+    "server_sha256": "d3b129d47222101e97abf29c2ff22124875ba38630603c65b6c4bc8d52f12551",
+    "fixture_manifest_sha256": "04eff0e130bb063ad45dc9c6e06e2656708008fb90ab364dc52dee7bcf6b4b47",
+    "k6_sha256": "9fced9ff140d73bf3d69b3cde2493adce3807b35ab210a5cb0771045d0ad5a29",
+    "server_logical_cpu": 2,
+    "client_affinity": [
+      0,
+      1,
+      3
+    ],
+    "duration_seconds": 3,
+    "vus": 8,
+    "target_rps": [
+      1000,
+      8000
+    ],
+    "contract_preflight": {
+      "profiles": 33,
+      "byte_or_value_round_trips": 198,
+      "passed": true
+    }
+  },
+  "toolchain_comments": {
+    "qsl-comparison-http": [
+      "",
+      "String dump of section '.comment':",
+      "  [     0]  GCC: (Debian 14.2.0-19) 14.2.0",
+      "  [    20]  rustc version 1.100.1 (20ddd0171 2026-11-25)",
+      "  [    4d]  Linker: LLD 23.1.5 (/checkout/src/llvm-project/llvm 0a5579eb649d3634a9c30ac873300cc2944fa070)",
+      ""
+    ],
+    "qsl-optimized-batch": [
+      "",
+      "String dump of section '.comment':",
+      "  [     0]  GCC: (Debian 14.2.0-19) 14.2.0",
+      "  [    20]  rustc version 1.100.1 (20ddd0171 2026-11-25)",
+      "  [    4d]  Linker: LLD 23.1.5 (/checkout/src/llvm-project/llvm 0a5579eb649d3634a9c30ac873300cc2944fa070)",
+      ""
+    ],
+    "qsl-all-features-bench": [
+      "",
+      "String dump of section '.comment':",
+      "  [     0]  GCC: (Debian 14.2.0-19) 14.2.0",
+      "  [    20]  rustc version 1.100.1 (20ddd0171 2026-11-25)",
+      "  [    4d]  Linker: LLD 23.1.5 (/checkout/src/llvm-project/llvm 0a5579eb649d3634a9c30ac873300cc2944fa070)",
+      ""
+    ]
+  }
+}
